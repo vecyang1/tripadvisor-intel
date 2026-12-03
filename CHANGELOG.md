@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-04] - 2026-12-04
+
+### Maintenance
+- Auto-sanitize privacy files and local paths (`77ad0fe`)
+- Auto-sanitize privacy files and local paths (`f80c0ad`)
+- Auto-sanitize privacy files and local paths (`a38e8ff`)
+
 ## [2026-10-30] - 2026-10-30
 
 ### Fixed
